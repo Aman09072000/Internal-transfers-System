@@ -1,0 +1,9 @@
+app:
+  env: dev
+  port: 3000
+db:
+  host: localhost
+  user: postgres
+  password: admin
+  name: postgres
+  port: 5432
